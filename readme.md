@@ -1,6 +1,6 @@
-==================================================
+
 LEVGI HUB ULTIMATE (v10.1)
-==================================================
+
 
 [TR] KULLANIM VE ÇALIŞTIRMA
 Uygulamayı başlatmak için aşağıdaki klasöre gidin ve çalıştırılabilir (.exe) dosyayı açın:
