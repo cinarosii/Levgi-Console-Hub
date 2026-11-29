@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="watermarked_img_15332690512087136351.jpg" alt="LEVGI HUB Logo" width="180" height="180" style="border-radius: 20px;"/>
-
 # 🚀 LEVGI HUB Ultimate
 
 **The Ultimate Console Experience & Game Launcher for Windows**
